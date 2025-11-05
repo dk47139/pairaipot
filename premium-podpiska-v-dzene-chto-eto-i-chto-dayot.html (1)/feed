@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	
+	>
+<channel>
+	<title>
+	Комментарии: Премиум-подписка в Дзене: что это и что даёт	</title>
+	<atom:link href="https://pairaipot.vercel.app/premium-podpiska-v-dzene-chto-eto-i-chto-dayot.html/feed" rel="self" type="application/rss+xml" />
+	<link>https://pairaipot.vercel.app/premium-podpiska-v-dzene-chto-eto-i-chto-dayot.html</link>
+	<description>О гаджетах и не только</description>
+	<lastBuildDate>Sat, 25 Oct 2025 13:26:30 +0000</lastBuildDate>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	</channel>
+</rss>
